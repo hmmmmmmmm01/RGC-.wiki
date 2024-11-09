@@ -1,1 +1,2 @@
-[813d2eba-d743-4f3c-a92c-3ed5efacba9a_RGC_WEB.pdf](https://github.com/user-attachments/files/17649597/813d2eba-d743-4f3c-a92c-3ed5efacba9a_RGC_WEB.pdf)
+
+[ea4562ca-eed3-4dc6-82c8-bc5ba253b5ac_RGC_WEB.pdf](https://github.com/user-attachments/files/17689159/ea4562ca-eed3-4dc6-82c8-bc5ba253b5ac_RGC_WEB.pdf)
